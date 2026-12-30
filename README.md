@@ -1,5 +1,7 @@
 # PixivHarvest
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 原生 Kotlin + Jetpack Compose 编写的 Android Pixiv 高速批量下载与浏览客户端（纯黑 OLED 极简深色主题）。
 
 ## 核心功能
@@ -29,6 +31,16 @@
 ```bash
 gradle assembleDebug
 ```
+
+## 开源信息与致谢
+
+本项目基于 [MIT License](LICENSE) 开源发布。
+
+项目使用了以下开源组件与字体：
+- [Kotlin](https://kotlinlang.org/) & [Jetpack Compose](https://developer.android.com/jetpack/compose)（Apache-2.0）
+- [OkHttp](https://square.github.io/okhttp/)（Apache-2.0）
+- [Coil](https://coil-kt.github.io/coil/)（Apache-2.0）
+- [Google Noto Sans SC](https://fonts.google.com/noto/specimen/Noto+Sans+SC)（SIL Open Font License 1.1）
 
 ## 免责声明
 
